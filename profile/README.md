@@ -7,6 +7,7 @@ Sonic Field Labs is the experimental research and development arm of [Sonic Fiel
 
 ## Listening Stack
 * **[LISTENING.md](https://listening.md)** - Manifesto, stack and conceptual framework for research on algorithmic acoulogy.
+* **[Khipu](https://github.com/sonicfieldlabs/khipu)** — Centaur Listening System: sessions, the line, recursion, MCP server for agents, and Khipu Remote.
 * **[The Listening Stack](https://github.com/sonicfieldlabs/listening-stack)** — single installer for our agentic listening infrastructure.
 * **[Oída](https://github.com/sonicfieldlabs/oida)** — listening agent with several modes of audio interpretation.
 * **[AKOÚŌ](https://github.com/sonicfieldlabs/akouo)** — protocols and skills for agentic and critical listening.
