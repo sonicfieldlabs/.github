@@ -13,6 +13,7 @@ Sonic Field Labs is the experimental research and development arm of [Sonic Fiel
 * **[AKOÚŌ](https://github.com/sonicfieldlabs/akouo)** — protocols and skills for agentic and critical listening.
 * **[Earworm](https://github.com/sonicfieldlabs/earworm)** — a persistent memory runtime for listening operations.
 * **[Akousmata](https://github.com/sonicfieldlabs/akousmata)** — shared memory and navigation for heard things, listening events, and sonic relations.
+* **[Auditum Record](https://github.com/sonicfieldlabs/auditum-record)** — open, audio-optional container format (`.auditum`) for bounded listening encounters, layered observations, provenance, and selective disclosure.
 
 
 ## Sonic Matter Framework
