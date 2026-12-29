@@ -13,7 +13,7 @@ Sonic Field Labs is the experimental research and development arm of [Sonic Fiel
 * **[AKOÚŌ](https://github.com/sonicfieldlabs/akouo)** — protocols and skills for agentic and critical listening.
 * **[Earworm](https://github.com/sonicfieldlabs/earworm)** — a persistent memory runtime for listening operations.
 * **[Akousmata](https://github.com/sonicfieldlabs/akousmata)** — shared memory and navigation for heard things, listening events, and sonic relations.
-* **[Auditum Record](https://github.com/sonicfieldlabs/auditum-record)** — open, audio-optional container format (`.auditum`) for bounded listening encounters, layered observations, provenance, and selective disclosure.
+* **[Auditum Record](https://github.com/sonicfieldlabs/auditum-record)** — open, audio-optional container format (`.auditum`, `auditum/1` `v1.0-draft3`) for bounded listening encounters, layered observations, multimodal features, enforceable policies, provenance, and selective disclosure.
 
 
 ## Sonic Matter Framework
@@ -24,7 +24,7 @@ Sonic Field Labs is the experimental research and development arm of [Sonic Fiel
 ## Other projects
 * **[Algophony](https://github.com/sonicfieldlabs/algophony)** — research on algorithmic generative soundscapes, listening, and algorithmic acoulogy.
 * **[ORAM](https://github.com/sonicfieldlabs/oram)** — an oracular responsive audio machine for recording, looping, transformation, and performance.
-* **[Skills](https://github.com/sonicfieldlabs/skills)** — portable agent skills for Sonic Field: contributing to its collections, searching its public index, and audio-vision puzzles.
+* **[Skills](https://github.com/sonicfieldlabs/skills)** — portable agent skills for Sonic Field: working with Auditum Record (`.auditum`), contributing to its collections, searching its public index, and audio-vision puzzles.
 
 Our work explores **re-listening, sonic lineage, digital akousmatics, listening sovereignty, and accountable AI audio systems**.
 
